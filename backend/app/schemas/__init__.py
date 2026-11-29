@@ -12,10 +12,11 @@ from app.schemas.content import (ContentPieceDetail, ContentPieceOut, EditIn, Ge
                                   JobOut, VersionCheckOut, VersionOut)
 from app.schemas.dashboard import CampaignCounts, DashboardOut, HealthOut, StatusCounts
 from app.schemas.review import ApproveIn, RejectIn, RequestChangesIn, ReviewOut
+from app.schemas.metrics import MetricsSummaryOut
 from app.schemas.user import UserOut
 
 __all__ = ["ActivityOut", "BrandIn", "BrandOut", "BrandUpdate", "BriefIn", "BriefOut", "BriefUpdate",
            "CampaignIn", "CampaignOut", "MemberIn", "MemberOut", "CommentIn", "CommentOut",
            "ContentPieceDetail", "ContentPieceOut", "EditIn", "GenerateOut", "JobOut", "VersionCheckOut", "VersionOut",
            "CampaignCounts", "DashboardOut", "HealthOut", "StatusCounts", "ApproveIn", "RejectIn",
-           "RequestChangesIn", "ReviewOut", "UserOut"]
+           "RequestChangesIn", "ReviewOut", "UserOut", "MetricsSummaryOut"]

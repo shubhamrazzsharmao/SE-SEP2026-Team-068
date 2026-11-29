@@ -1,0 +1,56 @@
+{
+  "scope": {
+    "scope": "campaign",
+    "campaign_id": 1,
+    "brand_id": null,
+    "from_date": "2024-10-01",
+    "to_date": "2024-11-28"
+  },
+  "generated_at": "2024-11-28T00:00:00Z",
+  "kpis": {
+    "posts_generated": 60,
+    "posts_approved": 38,
+    "approved_without_changes_rate": 0.68,
+    "avg_revision_requests_per_approved_post": 0.74,
+    "median_hours_to_approval": 5.3,
+    "avg_hours_to_approval": 7.1,
+    "generation_success_rate": 0.95,
+    "avg_generation_seconds": 12.4
+  },
+  "funnel": [
+    { "stage": "generated", "count": 60 },
+    { "stage": "reviewed", "count": 52 },
+    { "stage": "approved", "count": 38 }
+  ],
+  "revisions_over_time": [
+    { "week_start": "2024-10-07", "avg_revisions": 1.2, "approved_count": 5 },
+    { "week_start": "2024-10-14", "avg_revisions": 0.9, "approved_count": 7 },
+    { "week_start": "2024-10-21", "avg_revisions": 0.6, "approved_count": 6 },
+    { "week_start": "2024-10-28", "avg_revisions": 0.4, "approved_count": 8 },
+    { "week_start": "2024-11-04", "avg_revisions": 0.5, "approved_count": 5 },
+    { "week_start": "2024-11-11", "avg_revisions": 0.3, "approved_count": 4 },
+    { "week_start": "2024-11-18", "avg_revisions": 0.2, "approved_count": 3 },
+    { "week_start": "2024-11-25", "avg_revisions": 0.1, "approved_count": 0 }
+  ],
+  "by_platform": [
+    { "platform": "blog",      "status": "approved",       "count": 10 },
+    { "platform": "blog",      "status": "pending_review", "count": 3  },
+    { "platform": "blog",      "status": "rejected",       "count": 2  },
+    { "platform": "facebook",  "status": "approved",       "count": 9  },
+    { "platform": "facebook",  "status": "pending_review", "count": 4  },
+    { "platform": "facebook",  "status": "rejected",       "count": 1  },
+    { "platform": "instagram", "status": "approved",       "count": 11 },
+    { "platform": "instagram", "status": "pending_review", "count": 5  },
+    { "platform": "instagram", "status": "draft",          "count": 2  },
+    { "platform": "linkedin",  "status": "approved",       "count": 8  },
+    { "platform": "linkedin",  "status": "pending_review", "count": 3  },
+    { "platform": "linkedin",  "status": "rejected",       "count": 2  }
+  ],
+  "tier2": {
+    "available": false,
+    "first_pass_rate": null,
+    "auto_caught_count": null,
+    "cost_per_approved_post": null,
+    "top_failing_checks": []
+  }
+}
