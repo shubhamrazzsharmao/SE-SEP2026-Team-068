@@ -1,5 +1,5 @@
 import type { IconType } from "react-icons";
-import { LuClipboardCheck, LuFolderKanban, LuLayoutDashboard, LuUsers } from "react-icons/lu";
+import { LuChartColumn, LuClipboardCheck, LuFolderKanban, LuLayoutDashboard, LuUsers } from "react-icons/lu";
 
 export type NavItem = { label: string; href: string; icon: IconType; badge?: "reviews" };
 
@@ -10,6 +10,7 @@ export const mainNav: NavItem[] = [
   { label: "Brand setup", href: "/clients", icon: LuUsers },
   { label: "Campaigns", href: "/campaigns", icon: LuFolderKanban },
   { label: "Reviews", href: "/reviews", icon: LuClipboardCheck, badge: "reviews" },
+  { label: "Metrics", href: "/metrics", icon: LuChartColumn },
 ];
 
 export const footerNav: NavItem[] = [];

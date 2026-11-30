@@ -45,6 +45,22 @@ export default async function CampaignPage({ params, searchParams }: {
             <p className="mt-1 text-sm">Your role: <strong className="text-ink">{ROLE_LABEL[role]}</strong></p>
           </>
         }
+        actions={
+          <nav className="flex gap-1" aria-label="Campaign sections">
+            <span
+              className="rounded-xl border border-ink bg-ink px-4 py-2 text-sm font-semibold text-white"
+              aria-current="page"
+            >
+              Content
+            </span>
+            <Link
+              href={`/campaigns/${id}/metrics`}
+              className="rounded-xl border border-line bg-white px-4 py-2 text-sm font-semibold text-muted transition-colors hover:border-ink/30 hover:text-ink"
+            >
+              Metrics
+            </Link>
+          </nav>
+        }
       />
 
       <div className="grid gap-6 lg:grid-cols-3">
